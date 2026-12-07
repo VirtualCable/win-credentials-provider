@@ -2,6 +2,10 @@
 name = "win_cred_provider"
 version = "0.1.0"
 edition = "2024"
+license = "BSD-3-Clause"
+authors = ["Virtual Cable S.L."]
+# Credential provider DLL for UDS; not for crates.io.
+publish = false
 
 [lib]
 crate-type = ["cdylib", "rlib"]
